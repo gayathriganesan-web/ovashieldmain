@@ -1,0 +1,7 @@
+{
+  "name": "OvaShield",
+  "description": "Smart PCOS Health Screening & Monitoring Web Application providing deterministic rule-based risk evaluation, cycle tracking, AI educational insights, and doctor monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
